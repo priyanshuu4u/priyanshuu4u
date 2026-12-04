@@ -13,7 +13,7 @@
 
 ## Operating principles
 
-<pre><code>ROLE        = Product-minded developer
+<pre><code>
 LOCATION    = Kharghar, Navi Mumbai
 PUBLIC_REPOS = 2
 COMMUNITY   = 0 followers</code></pre>
