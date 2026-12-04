@@ -4,7 +4,7 @@
   <img src="https://www.gitskins.com/api/section/hero?username=priyanshuu4u&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F345852620%3Fu%3D894551219dc15c626f0344545723c16a76eb1467%26v%3D4" alt="priyanshuu4u hero visual" />
 </p>
 
-**prix4u** · Product-minded developer
+**prix4u** · Exploring AI Tools
 
 ## 📌 About Me
 - 💡 I'm an aspiring developer with a big goal: to build an AI of my own.
