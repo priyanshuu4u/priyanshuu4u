@@ -6,6 +6,11 @@
 
 **prix4u** · Product-minded developer
 
+## 📌 About Me
+- 💡 I'm an aspiring developer with a big goal: to build an AI of my own.
+- 🐍 Currently focused on Python, web development, and SQL.
+
+
 ## Operating principles
 
 <pre><code>ROLE        = Product-minded developer
@@ -46,4 +51,16 @@ No public language data yet — building the first project in the open.
 
 <a href="https://github.com/priyanshuu4u">GitHub</a>
 
-<p align="center"><sub>prix4u · <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-s4kg">DevOps Remix</a> template by <a href="https://www.gitskins.com/creators/Ezz08">@Ezz08</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+## 🛠️ Skills
+
+> ## Programming Language
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Web Development
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><strong>SQL</strong></p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/priyanshu-kumbhar/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:priyanshukumbhar57@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
